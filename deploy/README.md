@@ -1,7 +1,7 @@
 # TURN 營運者 fork 部署手冊
 
 本目錄是 `open-4wd-turn` 的就地操作手冊與 manifests；規範值及跨 repo 契約仍以
-[open-4wd-specs 部署資訊](https://github.com/xjustloveux/open-4wd-specs/blob/master/%E9%83%A8%E7%BD%B2%E8%B3%87%E8%A8%8A/open-4wd-turn.md)
+[open-4wd-specs 部署資訊](https://github.com/open-4wd/open-4wd-specs/blob/master/%E9%83%A8%E7%BD%B2%E8%B3%87%E8%A8%8A/open-4wd-turn.md)
 為權威。公版 workflow 不自動部署，營運者 fork 必須明示設定 `DEPLOY_ENABLED=true`。
 
 ## Kubernetes 與 secrets
@@ -41,7 +41,7 @@ TURN over TLS 由 coturn 終止；憑證掛載在 `/etc/coturn-tls`，不放入 
 營運者 fork 可定期同步公版：
 
 ```sh
-git remote add upstream https://github.com/xjustloveux/open-4wd-turn.git
+git remote add upstream https://github.com/open-4wd/open-4wd-turn.git
 git fetch upstream
 git merge upstream/master --allow-unrelated-histories
 ```
