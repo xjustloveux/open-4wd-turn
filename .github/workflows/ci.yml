@@ -103,7 +103,7 @@ jobs:
 
   # 官方上游 required check；不成為 compose、smoke 或部署流程的 needs。
   comment-quality:
-    if: github.repository == 'xjustloveux/open-4wd-turn'
+    if: github.repository == 'open-4wd/open-4wd-turn'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

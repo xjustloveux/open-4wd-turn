@@ -1,11 +1,11 @@
 {
   "README.md": {
-    "ast_hash": "235aee2cf1aac57c8b5abb50bb11b69d",
-    "semantic_hash": "235aee2cf1aac57c8b5abb50bb11b69d"
+    "ast_hash": "c202878152438f3587d5b2d33aca0611",
+    "semantic_hash": "c202878152438f3587d5b2d33aca0611"
   },
   "deploy/README.md": {
-    "ast_hash": "bdc83ca258c1989cc11e2aebd9b58f70",
-    "semantic_hash": "bdc83ca258c1989cc11e2aebd9b58f70"
+    "ast_hash": "be9a77ea9edc319bec6f1c312000cc4c",
+    "semantic_hash": "be9a77ea9edc319bec6f1c312000cc4c"
   },
   "deploy/coturn-image.txt": {
     "ast_hash": "67bc242deca947da41f443f0ebf2e11a",
@@ -28,7 +28,7 @@
     "semantic_hash": "56a733cbb8180a2758fb5a646e88e67f"
   },
   "deploy/test_workflow_contract.py": {
-    "ast_hash": "687f6204e73765354fb4626ac043050c",
-    "semantic_hash": "687f6204e73765354fb4626ac043050c"
+    "ast_hash": "830dfe8c69b50d3f5abacf4d34e8fd5a",
+    "semantic_hash": "830dfe8c69b50d3f5abacf4d34e8fd5a"
   }
 }

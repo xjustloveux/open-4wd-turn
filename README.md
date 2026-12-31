@@ -1,6 +1,6 @@
 # open-4wd-turn
 
-[![CI](https://github.com/xjustloveux/open-4wd-turn/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/xjustloveux/open-4wd-turn/actions/workflows/ci.yml)
+[![CI](https://github.com/open-4wd/open-4wd-turn/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/open-4wd/open-4wd-turn/actions/workflows/ci.yml)
 
 Open4WD 的 STUN／TURN 節點公版 Template。服務本體為第三方開源
 [coturn](https://github.com/coturn/coturn)（BSD）；本 repo 不自 build 服務程式，只提供設定、
@@ -17,7 +17,7 @@ Open4WD 的 STUN／TURN 節點公版 Template。服務本體為第三方開源
 Linux 主機的單機 Docker Compose：
 
 ```sh
-git clone https://github.com/xjustloveux/open-4wd-turn.git
+git clone https://github.com/open-4wd/open-4wd-turn.git
 cd open-4wd-turn/deploy
 cp .env.example .env
 set -a; . ./.env; set +a
@@ -34,7 +34,7 @@ docker compose up -d
 防火牆、容器身分例外、smoke 與同步流程見：
 
 - [repo 就地部署手冊](deploy/README.md)
-- [open-4wd-specs 部署權威](https://github.com/xjustloveux/open-4wd-specs/blob/master/%E9%83%A8%E7%BD%B2%E8%B3%87%E8%A8%8A/open-4wd-turn.md)
+- [open-4wd-specs 部署權威](https://github.com/open-4wd/open-4wd-specs/blob/master/%E9%83%A8%E7%BD%B2%E8%B3%87%E8%A8%8A/open-4wd-turn.md)
 - [coturn 設定模板](config/turnserver.conf.tmpl)
 - [Docker Compose](deploy/docker-compose.yml)
 - [Kubernetes manifests](deploy/k8s/)
@@ -55,15 +55,15 @@ node --test scripts/prepare-graphify-release.test.mjs
 
 ## Open4WD 生態
 
-- [主遊戲](https://github.com/xjustloveux/open-4wd)
-- [規格](https://github.com/xjustloveux/open-4wd-specs)
-- [Signaling Template](https://github.com/xjustloveux/open-4wd-signaling)
-- [Pinning Template](https://github.com/xjustloveux/open-4wd-pinning)
+- [主遊戲](https://github.com/open-4wd/open-4wd)
+- [規格](https://github.com/open-4wd/open-4wd-specs)
+- [Signaling Template](https://github.com/open-4wd/open-4wd-signaling)
+- [Pinning Template](https://github.com/open-4wd/open-4wd-pinning)
 
 ## 貢獻、安全與授權
 
 一般貢獻請使用 GitHub Issue／Pull Request；安全弱點請依
-[Open4WD Security Reporting](https://github.com/xjustloveux/open-4wd-specs/blob/master/%E8%B3%87%E5%AE%89%E8%A6%8F%E7%AF%84.md#101-reporting)
+[Open4WD Security Reporting](https://github.com/open-4wd/open-4wd-specs/blob/master/%E8%B3%87%E5%AE%89%E8%A6%8F%E7%AF%84.md#101-reporting)
 私下回報，不要公開揭露細節。
 
 本 repo 的設定模板與 manifests 採 [MIT](LICENSE) 授權；coturn 本體為第三方 BSD 軟體。

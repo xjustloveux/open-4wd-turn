@@ -37,7 +37,7 @@ class WorkflowContractTest(unittest.TestCase):
     def test_root_readme_uses_github_ci_and_repository_license(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn(
-            "[![CI](https://github.com/xjustloveux/open-4wd-turn/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/xjustloveux/open-4wd-turn/actions/workflows/ci.yml)",
+            "[![CI](https://github.com/open-4wd/open-4wd-turn/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/open-4wd/open-4wd-turn/actions/workflows/ci.yml)",
             readme,
         )
         self.assertIn("[MIT](LICENSE)", readme)
@@ -49,10 +49,10 @@ class WorkflowContractTest(unittest.TestCase):
             "開發中",
             "主遊戲尚未正式公開",
             "[MIT](LICENSE)",
-            "https://github.com/xjustloveux/open-4wd-specs/blob/master/%E8%B3%87%E5%AE%89%E8%A6%8F%E7%AF%84.md#101-reporting",
+            "https://github.com/open-4wd/open-4wd-specs/blob/master/%E8%B3%87%E5%AE%89%E8%A6%8F%E7%AF%84.md#101-reporting",
         ):
             self.assertIn(required, readme)
-        self.assertNotIn("https://github.com/xjustloveux/open-4wd/security/policy", readme)
+        self.assertNotIn("https://github.com/open-4wd/open-4wd/security/policy", readme)
         self.assertNotRegex(readme, r"部署 repo|deployment repo")
         self.assertIn("營運者 fork", readme)
 
@@ -90,7 +90,7 @@ class WorkflowContractTest(unittest.TestCase):
 
     def test_comment_quality_is_official_only_and_not_a_deploy_dependency(self) -> None:
         ci = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
-        self.assertIn("if: github.repository == 'xjustloveux/open-4wd-turn'", ci)
+        self.assertIn("if: github.repository == 'open-4wd/open-4wd-turn'", ci)
         self.assertIn("python3 scripts/comment_quality_self_test.py", ci)
         self.assertIn("python3 scripts/comment_hook_runner_self_test.py", ci)
         self.assertIn("python3 scripts/comment_quality.py", ci)
